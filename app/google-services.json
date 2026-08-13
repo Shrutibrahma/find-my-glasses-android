@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "267763212348",
+    "firebase_url": "https://findmyglassesv2-default-rtdb.firebaseio.com",
+    "project_id": "findmyglassesv2",
+    "storage_bucket": "findmyglassesv2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267763212348:android:0bba4d8e64a80ba09ea339",
+        "android_client_info": {
+          "package_name": "com.example.findmyglasses_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1-y03_9Aokgp7MLe_weKqBUoFPpnCogM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267763212348:android:3adb0f62b17dc4399ea339",
+        "android_client_info": {
+          "package_name": "com.example.glasses_findmyglasses_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1-y03_9Aokgp7MLe_weKqBUoFPpnCogM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
